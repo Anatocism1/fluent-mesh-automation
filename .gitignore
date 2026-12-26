@@ -1,0 +1,42 @@
+# Python and IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+# Secrets, licenses, and local Ansys environments
+*.lic
+*.pem
+*.key
+*server-info*
+*server_info*
+PyFluent_Runtime/
+# Ansys geometry, mesh and simulation results
+*.step
+*.stp
+*.scdoc
+*.scdocx
+*.msh
+*.msh.h5
+*.cas
+*.cas.h5
+*.dat
+*.dat.h5
+*.wft
+*.trn
+*.jou
+*.out
+*.log
+*.err
+*.lock
+MeshOptimization_*/
+grid_independence/
+*_workflow_files/
+# Local backups and generated data
+*.bak
+*.tmp
+Thumbs.db
+.DS_Store
